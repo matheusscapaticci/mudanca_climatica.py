@@ -6,7 +6,7 @@ Curiosidades: Mostra o que as mudanças climáticas causam no planeta.
 Dicas: Mostra como conter esse fenômeno dando alguns exemplo do que fazer no dia a dia.
 Quiz: Faz algumas perguntas sobre as mudanças climáticas e mostra sua pontuação no final
 
-Sobre o Projeto: Esse site tem a intenção de fazer um mundo melhorado.
+Sobre o Projeto: Esse site tem a intenção de melhorar o mundo cuidando e preservando ele.
 
 Feito por: Matheus e Guilherme
 
