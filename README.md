@@ -9,3 +9,5 @@ Quiz: Faz algumas perguntas sobre as mudanças climáticas e mostra sua pontuaç
 Sobre o Projeto: Esse site tem a intenção de fazer um mundo melhorado.
 
 Feito por: Matheus e Guilherme
+
+<img width="1672" height="817" alt="image" src="https://github.com/user-attachments/assets/fb094037-72ff-4e27-9072-946294e7c97c" />
