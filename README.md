@@ -1,3 +1,11 @@
-# mudan-a_climatica.py
+Aplicativo sobre mudanças climáticas
 
-- site conectado com assistente virtual
+Este aplicativo mostra curiosidades, dicas e possui um quiz sobre a mudança climática.
+
+Curiosidades: Mostra o que as mudanças climáticas causam no planeta.
+Dicas: Mostra como conter esse fenômeno dando alguns exemplo do que fazer no dia a dia.
+Quiz: Faz algumas perguntas sobre as mudanças climáticas e mostra sua pontuação no final
+
+Sobre o Projeto: Esse site tem a intenção de fazer um mundo melhorado.
+
+Feito por: Matheus e Guilherme
